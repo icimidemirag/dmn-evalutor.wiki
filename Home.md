@@ -11,4 +11,3 @@
 
 - **[Giriş](https://github.com/icimidemirag/dmn-evalutor/wiki/Giri%C5%9F)**
 - **[Visual Notation](https://github.com/icimidemirag/dmn-evalutor/wiki/Visual-Notation)**
-- **[Decision Logic]()**
