@@ -6,5 +6,9 @@
 - **[Hit Policy](https://github.com/icimidemirag/dmn-evalutor/wiki/Hit-Policy)**
 - **[Date Time Support](https://github.com/icimidemirag/dmn-evalutor/wiki/Date-Time-Support)**
 
+
 # DMN
 
+- **[Giriş](https://github.com/icimidemirag/dmn-evalutor/wiki/Giri%C5%9F)**
+- **[Visual Notation]()**
+- **[Decision Logic]()**
